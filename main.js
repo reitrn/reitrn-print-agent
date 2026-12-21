@@ -291,6 +291,7 @@ function buildZPL(label, widthMm, heightMm) {
   const h = Math.round(heightMm * dpm);
   const lines = [
     '^XA',
+    '^CI28', // UTF-8 text — accented product names otherwise print as CP850 junk
     `^PW${w}`,
     `^LL${h}`,
     '^CF0,32',
@@ -308,6 +309,7 @@ function buildTSPL(label, widthMm, heightMm) {
   const lines = [
     `SIZE ${widthMm} mm, ${heightMm} mm`,
     'GAP 2 mm, 0 mm',
+    'CODEPAGE UTF-8',
     'DIRECTION 0,0',
     'SPEED 4',
     'DENSITY 8',

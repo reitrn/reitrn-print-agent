@@ -1,6 +1,6 @@
 {
   "name": "reitrn-print-agent",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "reitrn. Print Agent — local USB print server",
   "main": "main.js",
   "scripts": {
